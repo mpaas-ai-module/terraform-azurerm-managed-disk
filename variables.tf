@@ -28,7 +28,7 @@ variable "disk_size_gb" {
 
 # Attachment
 variable "virtual_machine_id" {
-  type        = string
+  type = string
   description = "The self link of the VM"
 }
 variable "lun" {
@@ -39,30 +39,10 @@ variable "lun" {
 variable "caching" {
   type        = string
   description = "Specifies the caching requirements for this Data Disk. Possible values include None, ReadOnly and ReadWrite."
-  default     = "ReadWrite"
+  default = "ReadWrite"
 }
 variable "network_access_policy" {
-  type    = string
-  default = "AllowPrivate"
-
-}
-variable "disk_access_id" {
   type = string
-
-}
-
-variable "public_network_access_enabled" {
-  type    = bool
-  default = "false"
-
-}
-
-variable "source_resource_id" {
-  type        = string
-  description = "source resource id"
-}
-variable "trusted_launch_enabled" {
-  type        = bool
-  description = "source resource id"
-  default     = false
+  default = "AllowPrivate"
+  
 }
